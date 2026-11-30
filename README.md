@@ -140,6 +140,23 @@ Dokumen ini berisi rekam jejak pelaksanaan praktikum, berkas pemodelan UML, doku
 
 ---
 
+## 🔹 Pertemuan 7
+
+| Atribut | Keterangan |
+|---------|------------|
+| ID Artefak | LAB-P07-SEQ / SIA-P07-SEQ |
+| Judul | Sequence Diagram: Interaksi Objek Berdasarkan Skenario dan Kandidat Class |
+| Topik | Sequence Diagram, Lifeline, Activation Bar, Message, Return Message, serta Fragmen `ref`, `alt`, dan `opt` |
+| Pertemuan | 07 |
+| Sumber Kebutuhan | LAB-UC03, LAB-UC04, LAB-UC05, LAB-UC06, LAB-UC11, LAB-UC12 (Tabel 5.1, 5.10, 5.12, 5.13) & SIA-UC08, SIA-UC09 (Tabel 5.14) |
+| Jenis/Status | Sequence Diagram & Pemodelan Interaksi Objek (OMG UML 2.5.1) |
+| Kakas | Draw.io & Markdown |
+| Pembuat | Cecep Faisal Ahmad (2406033) |
+| Versi | v01 – 30 November 2026 |
+| Status | ✅ Selesai |
+
+---
+
 # 📈 Statistik Artefak
 
 | Jenis Artefak | Jumlah |
