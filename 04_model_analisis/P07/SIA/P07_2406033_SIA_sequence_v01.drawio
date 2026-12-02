@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="P07_2406033_SIA_sequence_v01" id="seq-77833270">
-    <mxGraphModel dx="1586" dy="958" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="1460" math="0" shadow="0">
+    <mxGraphModel dx="760" dy="459" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="1460" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -124,7 +124,7 @@
         <mxCell id="c32" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="6. memeriksa rentang nilai" vertex="1">
           <mxGeometry height="16" width="180" x="365" y="394" as="geometry" />
         </mxCell>
-        <mxCell id="c33" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;edgeStyle=none;">
+        <mxCell id="c33" edge="1" parent="1" style="html=1;endArrow=block;endFill=0;rounded=0;strokeColor=#333333;edgeStyle=none;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="356" y="416" as="sourcePoint" />
             <mxPoint x="554" y="416" as="targetPoint" />
@@ -172,7 +172,7 @@
         <mxCell id="c43" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="8. inputNilai(): menyimpan&lt;br&gt;nilai dengan status Belum&lt;br&gt;Dipublikasikan" vertex="1">
           <mxGeometry height="44" width="180" x="365" y="674" as="geometry" />
         </mxCell>
-        <mxCell id="c44" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;edgeStyle=none;">
+        <mxCell id="c44" edge="1" parent="1" style="html=1;endArrow=block;endFill=0;rounded=0;strokeColor=#333333;edgeStyle=none;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="356" y="724" as="sourcePoint" />
             <mxPoint x="554" y="724" as="targetPoint" />
@@ -208,7 +208,7 @@
         <mxCell id="c51" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="11. publikasikan(): mengubah&lt;br&gt;status nilai menjadi&lt;br&gt;Dipublikasikan" vertex="1">
           <mxGeometry height="44" width="180" x="365" y="860" as="geometry" />
         </mxCell>
-        <mxCell id="c52" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;edgeStyle=none;">
+        <mxCell id="c52" edge="1" parent="1" style="html=1;endArrow=block;endFill=0;rounded=0;strokeColor=#333333;edgeStyle=none;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="356" y="910" as="sourcePoint" />
             <mxPoint x="554" y="910" as="targetPoint" />
@@ -262,7 +262,7 @@
         <mxCell id="c63" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="16. mengambil nilai semester&lt;br&gt;yang dipilih" vertex="1">
           <mxGeometry height="30" width="180" x="365" y="1104" as="geometry" />
         </mxCell>
-        <mxCell id="c64" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;rounded=0;strokeColor=#333333;edgeStyle=none;">
+        <mxCell id="c64" edge="1" parent="1" style="html=1;endArrow=block;endFill=0;rounded=0;strokeColor=#333333;edgeStyle=none;">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="356" y="1140" as="sourcePoint" />
             <mxPoint x="554" y="1140" as="targetPoint" />
