@@ -157,6 +157,43 @@ Dokumen ini berisi rekam jejak pelaksanaan praktikum, berkas pemodelan UML, doku
 
 ---
 
+## 🔹 Pertemuan 8
+
+| Atribut | Keterangan |
+|---------|------------|
+| ID Artefak | LAB-P08-CLS / SIA-P08-CLS |
+| Judul | Class Diagram Desain: Dari Kebutuhan dan Skenario ke Model Desain |
+| Topik | Class Diagram, Visibility, Atribut dan Method Bertipe, Association, Composition, Multiplisitas, Enumeration, serta Package |
+| Pertemuan | 08 |
+| Sumber Kebutuhan | LAB: Tabel 7.2 dan 7.3 (Pertemuan 7), Tabel 5.1 langkah 6 (LAB-UC03), sequence diagram Pertemuan 7, state machine Pertemuan 10 & SIA: SIA-UC08 sampai SIA-UC13 (Pertemuan 5), sequence diagram Pertemuan 7, state machine Pertemuan 10 |
+| Jenis/Status | Class Diagram Desain & Pemodelan Struktur Class (OMG UML 2.5.1) |
+| Kakas | Draw.io & Markdown |
+| Pembuat | Cecep Faisal Ahmad (2406033) |
+| Versi | v01 – 7 Desember 2026 |
+| Status | ✅ Selesai|
+
+### Berkas
+
+| Berkas | Keterangan |
+|--------|------------|
+| `P08_2406033_LAB_class_tahap1_v01.drawio` / `.png` | LAB Tahap 1: tiga class beserta atribut dan method |
+| `P08_2406033_LAB_class_tahap2_v01.drawio` / `.png` | LAB Tahap 2: association Peminjaman ke Peralatan |
+| `P08_2406033_LAB_class_v01.drawio` / `.png` | LAB final: composition Peminjaman ke Pengembalian, package LabAlat |
+| `P08_2406033_SIA_class_v01.drawio` / `.png` | SIA: Mahasiswa dan Nilai Mata Kuliah, package Akademik |
+| `P08_2406033_logbook.md` | Logbook: alasan keputusan, hasil checklist, catatan revisi |
+
+### Ringkasan Keputusan
+
+| Relasi | Jenis | Multiplisitas | Alasan singkat |
+|--------|-------|---------------|----------------|
+| Peminjaman ke Peralatan | Association | 1 : 0..* | Peralatan tetap bermakna tanpa peminjaman |
+| Peminjaman ke Pengembalian | Composition | 1 : 0..1 | Pengembalian tidak bermakna tanpa Peminjaman |
+| Nilai Mata Kuliah ke Mahasiswa | Association | 0..* : 1 | Satu mahasiswa memiliki banyak nilai |
+
+Tidak ada aggregation dan generalization class pada kasus LAB. KHS dan Bukti Pengajuan tidak digambar sebagai class.
+
+---
+
 # 📈 Statistik Artefak
 
 | Jenis Artefak | Jumlah |
