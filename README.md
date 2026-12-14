@@ -172,6 +172,31 @@ Dokumen ini berisi rekam jejak pelaksanaan praktikum, berkas pemodelan UML, doku
 | Versi | v01 – 7 Desember 2026 |
 | Status | ✅ Selesai|
 
+---
+
+## 🔹 Pertemuan 9
+
+| Atribut | Keterangan |
+|---------|------------|
+| ID Artefak | LAB-P09-CMP / SIA-P09-CMP |
+| Judul | Component Diagram: Dari Class dan Package ke Komponen Perangkat Lunak |
+| Topik | Component Diagram, Stereotype `<<component>>`, Provided & Required Interface, Port, Assembly Connector, serta Dependency |
+| Pertemuan | 09 |
+| Sumber Kebutuhan | LAB: Package `LabAlat` & class diagram (Pertemuan 8), objek antarmuka `:Sistem Peminjaman` & method sequence (Pertemuan 7), Tabel skenario (Pertemuan 5) & SIA: Package `Akademik` & class diagram (Pertemuan 8), objek antarmuka `:Sistem Hasil Studi` sequence (Pertemuan 7), Tabel skenario (Pertemuan 5) |
+| Jenis/Status | Component Diagram & Pemodelan Struktur Komponen Perangkat Lunak (OMG UML 2.5.1) |
+| Kakas | Draw.io & Markdown |
+| Pembuat | Isal (2406096) |
+| Versi | v01 — 14 Desember 2026 |
+| Status | ✅ Selesai |
+
+---
+
+### Berkas
+
+- `04_model_analisis/P09/LAB/P09_2406096_LAB_component_v01.drawio` (`.png`)
+- `04_model_analisis/P09/SIA/P09_2406096_SIA_component_v01.drawio` (`.png`)
+- `04_model_analisis/P09/P09_2406096_Laporan_Singkat_v01.md`
+
 ### Berkas
 
 | Berkas | Keterangan |
