@@ -1,0 +1,171 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="8-SOrRjVfx-sNLDKAK8w">
+    <mxGraphModel dx="1586" dy="957" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="siadep-root" />
+        <mxCell id="siadep-layer" parent="siadep-root" />
+        <mxCell id="siadep-c1" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=12;fontStyle=1;align=left;" value="P10 SIA Deployment Diagram Final v01" vertex="1">
+          <mxGeometry height="20" width="1220" x="30" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-c2" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=9;align=left;fontColor=#4d4d4d;" value="Deployment diagram SIA dari komponen Pertemuan 9 (Antarmuka Hasil Studi, Pengelola Nilai, Pengelola Mahasiswa): komponen yang sama, ditempatkan pada lingkungan implementasi contoh" vertex="1">
+          <mxGeometry height="16" width="1220" x="30" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-n1" parent="siadep-layer" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=20;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;" value="" vertex="1">
+          <mxGeometry height="490" width="320" x="30" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-n1-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=11;fontStyle=1;align=center;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;br&gt;Perangkat Pengguna" vertex="1">
+          <mxGeometry height="32" width="275" x="45" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-a1" parent="siadep-layer" style="shape=note;size=14;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="58" width="215" x="105" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-a1-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontSize=10;align=center;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Artifact Antarmuka Hasil Studi" vertex="1">
+          <mxGeometry height="48" width="215" x="105" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-m1" edge="1" parent="siadep-layer" source="siadep-a1" style="html=1;rounded=0;endArrow=open;endFill=0;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="siadep-k1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-m1-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontSize=9;align=left;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="80" x="218" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-d1" edge="1" parent="siadep-layer" source="siadep-a1" style="html=1;rounded=0;endArrow=open;endFill=0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="32" y="214" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="siadep-d1-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=9;align=center;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="70" x="34" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-k1" parent="siadep-layer" style="html=1;whiteSpace=wrap;fillColor=#e6d0de;strokeColor=#996185;gradientColor=#d5739d;" value="" vertex="1">
+          <mxGeometry height="58" width="215" x="105" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-k1-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontSize=10;fontStyle=1;align=center;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;Antarmuka Hasil Studi" vertex="1">
+          <mxGeometry height="48" width="175" x="115" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-k1-ico" parent="siadep-layer" style="shape=module;jettyWidth=8;jettyHeight=4;html=1;fillColor=#e1ecf9;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="16" width="22" x="292" y="297" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-n1-note" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=9;align=left;" value="Artifact antarmuka ditempatkan pada perangkat pemakai. Penempatan ini contoh keputusan desain; dokumen tidak menetapkan perangkatnya." vertex="1">
+          <mxGeometry height="54" width="280" x="45" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-cp1" edge="1" parent="siadep-layer" style="html=1;rounded=0;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="320" as="sourcePoint" />
+            <mxPoint x="430" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="siadep-cp1-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=9;fontStyle=1;align=center;" value="jalur komunikasi" vertex="1">
+          <mxGeometry height="16" width="96" x="342" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-n2" parent="siadep-layer" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=20;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;" value="" vertex="1">
+          <mxGeometry height="490" width="420" x="430" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-n2-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=11;fontStyle=1;align=center;" value="Server Aplikasi" vertex="1">
+          <mxGeometry height="20" width="370" x="450" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-ee" parent="siadep-layer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="410" width="365" x="455" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-ee-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=10;fontStyle=1;align=center;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;Lingkungan Eksekusi Aplikasi" vertex="1">
+          <mxGeometry height="30" width="345" x="465" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-a2" parent="siadep-layer" style="shape=note;size=14;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="54" width="235" x="550" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-a2-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontSize=10;align=center;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Artifact Layanan Nilai" vertex="1">
+          <mxGeometry height="44" width="235" x="550" y="197" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-m2" edge="1" parent="siadep-layer" source="siadep-a2" style="html=1;rounded=0;endArrow=open;endFill=0;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="siadep-k2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-m2-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontSize=9;align=left;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="80" x="673" y="253" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-d2" edge="1" parent="siadep-layer" source="siadep-a2" style="html=1;rounded=0;endArrow=open;endFill=0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="432" y="219" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="siadep-d2-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=9;align=center;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="76" x="458" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-k2" parent="siadep-layer" style="html=1;whiteSpace=wrap;fillColor=#e6d0de;strokeColor=#996185;gradientColor=#d5739d;" value="" vertex="1">
+          <mxGeometry height="54" width="235" x="550" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-k2-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontSize=10;fontStyle=1;align=center;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;Pengelola Nilai" vertex="1">
+          <mxGeometry height="44" width="195" x="560" y="283" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-k2-ico" parent="siadep-layer" style="shape=module;jettyWidth=8;jettyHeight=4;html=1;fillColor=#e1ecf9;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="16" width="22" x="757" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-a3" parent="siadep-layer" style="shape=note;size=14;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="54" width="235" x="550" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-a3-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontSize=10;align=center;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Artifact Layanan Mahasiswa" vertex="1">
+          <mxGeometry height="44" width="235" x="550" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-m3" edge="1" parent="siadep-layer" source="siadep-a3" style="html=1;rounded=0;endArrow=open;endFill=0;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="siadep-k3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-m3-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontSize=9;align=left;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="80" x="673" y="419" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-d3" edge="1" parent="siadep-layer" source="siadep-a3" style="html=1;rounded=0;endArrow=open;endFill=0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="432" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="siadep-d3-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=9;align=center;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="76" x="458" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-k3" parent="siadep-layer" style="html=1;whiteSpace=wrap;fillColor=#e6d0de;strokeColor=#996185;gradientColor=#d5739d;" value="" vertex="1">
+          <mxGeometry height="54" width="235" x="550" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-k3-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontSize=10;fontStyle=1;align=center;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;Pengelola Mahasiswa" vertex="1">
+          <mxGeometry height="44" width="195" x="560" y="449" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-k3-ico" parent="siadep-layer" style="shape=module;jettyWidth=8;jettyHeight=4;html=1;fillColor=#e1ecf9;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="16" width="22" x="757" y="451" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-n2-note" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=8.5;align=left;" value="Kedua artifact layanan dijalankan pada node penyedia layanan (keputusan desain contoh); nama server dan lingkungan bersifat generik tanpa nama produk karangan." vertex="1">
+          <mxGeometry height="38" width="340" x="468" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-cp2" edge="1" parent="siadep-layer" style="html=1;rounded=0;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="850" y="320" as="sourcePoint" />
+            <mxPoint x="930" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="siadep-cp2-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=9;fontStyle=1;align=center;" value="jalur komunikasi" vertex="1">
+          <mxGeometry height="16" width="96" x="842" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-n3" parent="siadep-layer" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=20;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;" value="" vertex="1">
+          <mxGeometry height="490" width="330" x="930" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-n3-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=11;fontStyle=1;align=center;" value="Server Basis Data" vertex="1">
+          <mxGeometry height="20" width="290" x="945" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-a4" parent="siadep-layer" style="shape=note;size=14;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="66" width="215" x="1015" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-a4-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=middle;fontSize=10;align=center;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Artifact Basis Data SIA&lt;br&gt;(contoh keputusan desain)" vertex="1">
+          <mxGeometry height="56" width="215" x="1015" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-d4" edge="1" parent="siadep-layer" source="siadep-a4" style="html=1;rounded=0;endArrow=open;endFill=0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="932" y="218" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="siadep-d4-lbl" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=9;align=center;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="70" x="938" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-n3-note" parent="siadep-layer" style="text;html=1;whiteSpace=wrap;verticalAlign=top;fontSize=9;align=left;" value="Contoh keputusan desain (tidak wajib). Tidak memanifestasikan komponen Pertemuan 9 karena dokumen tidak menetapkan penyimpanan persisten." vertex="1">
+          <mxGeometry height="72" width="275" x="955" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="siadep-f1" parent="siadep-layer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;align=left;verticalAlign=top;fontSize=9;spacingLeft=10;spacingRight=10;spacingTop=6;" value="&lt;b&gt;Catatan Ketertelusuran &amp;amp; Larangan (Tabel 10.3 &amp;amp; Checklist C.4):&lt;/b&gt;&lt;br&gt;&amp;bull; &lt;b&gt;&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;&lt;/b&gt;: 1-berbanding-1 dari setiap artifact antarmuka/layanan ke komponen SIA Pertemuan 9 (tanpa ekstensi berkas karangan).&lt;br&gt;&amp;bull; &lt;b&gt;KHS bukan artifact&lt;/b&gt; (dokumen keluaran hasil baca atas data Mahasiswa dan Nilai Mata Kuliah). &lt;b&gt;Kalender Akademik&lt;/b&gt; tetap keputusan terbuka (bukan artifact/node).&lt;br&gt;&amp;bull; Nama node, artifact, dan jalur komunikasi adalah keputusan desain generik (tanpa nama server/produk/protokol karangan). Server Basis Data bersifat opsional." vertex="1">
+          <mxGeometry height="82" width="1230" x="30" y="592" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
